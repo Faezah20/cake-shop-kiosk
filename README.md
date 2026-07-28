@@ -1,4 +1,6 @@
 📖 Overview
+Live Kiosk Demo: https://chilaykiosk.netlify.app/
+
 Chilay is a fully interactive, voice-powered kiosk interface designed for a cake shop. It allows customers to browse cakes, design custom creations, and check out — all using touch or voice commands.
 
 Built with accessibility in mind, the kiosk features a one-hand mode for wheelchair users, continuous voice recognition, and support for multiple languages.
